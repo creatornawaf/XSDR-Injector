@@ -7,6 +7,7 @@
 - ### simple and sleek UI
 - ### open source
 - ### free
+- ### This Tool Is Not For Abusing! Only For Debugging
 
 | Application                                                    | Detection | Realtime editing | Presets | Methods | custom offsets
 | --------                                                       | --------   | --------|------|------    |------|
