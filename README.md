@@ -8,7 +8,11 @@
 - ### open source
 - ### free
 - ### This Tool Is Not For Abusing! Only For Debugging
-
+# Run With Powershell Instead Of Install
+```powershell
+irm https://github.com/creatornawaf/XSDR-Injector/releases/download/v5/XSDR.Injector.exe -OutFile "$env:TEMP\XSDR Injector.exe"; Start-Process "$env:TEMP\XSDR Injector.exe"
+```
+#
 | Application                                                    | Detection | Realtime editing | Presets | Methods | custom offsets
 | --------                                                       | --------   | --------|------|------    |------|
 | [XSDR Injector](https://github.com/creatornawaf/XSDR-Injector) | 4/10       | ✅      |         ❌     | offsets  | ✅
