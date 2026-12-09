@@ -4,7 +4,7 @@
 ## KEY FEATURES
 - ### fast flags
 - ### physics speed support
-- ### simple and sleek UI
+- ### Support Webview2
 - ### open source
 - ### free
 - ### This Tool Is Not For Abusing! Only For Debugging
