@@ -12,11 +12,14 @@
 ```powershell
 irm https://github.com/creatornawaf/XSDR-Injector/releases/download/v5/XSDR.Injector.exe -OutFile "$env:TEMP\XSDR Injector.exe"; Start-Process "$env:TEMP\XSDR Injector.exe"
 ```
+# Preview:
+<img width="1130" height="712" alt="image" src="https://github.com/user-attachments/assets/584b3282-0d5b-405d-ad85-ebe271b48704" />
+
 #
 | Application                                                    | Detection | Realtime editing | Presets | Methods | custom offsets
 | --------                                                       | --------   | --------|------|------    |------|
-| [XSDR Injector](https://github.com/creatornawaf/XSDR-Injector) | 4/10       | ✅      |         ❌     | offsets  | ✅
-| [XSDR Imgui](https://www.roblox.com/games/112432474581935/Purchase-XSDR-Imgui) | 4/10       | ✅      |         ✅     | offsets  | ✅
+| [XSDR Injector](https://github.com/creatornawaf/XSDR-Injector) | 2/10       | ✅      |         ❌     | offsets  | ✅
+| [XSDR Imgui](https://www.roblox.com/games/112432474581935/Purchase-XSDR-Imgui) | 2/10       | ✅      |         ✅     | offsets  | ✅
 
 note: XSDR Imgui is paid.
 ### [support us using this link.](https://discord.gg/jtTeUgAT2f)
